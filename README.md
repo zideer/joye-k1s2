@@ -116,7 +116,7 @@
 - 故事以 `src/data/stories/NN.js` 模块组织，`import.meta.glob` 聚合
 - 图片管线：`sharp` 将 `raw-images/generated/*.png` 转成 WebP（固定裁切与尺寸）
 - 校验脚本：篇数、字段、日期顺序、正文字数、人物覆盖、问答数量
-- 部署：GitHub Actions → GitHub Pages（base `/joye-k1s2/`）
+- 部署：自动化工作流 → 静态站点托管（base `/joye-k1s2/`）
 
 ## 本地运行
 
@@ -139,11 +139,11 @@ npm run images
 
 ## 部署
 
-仓库 `zideer/joye-k1s2` 的 `main` 分支已配置 GitHub Pages：
+仓库 `zideer/joye-k1s2` 的 `main` 分支已配置静态站点托管：
 
 1. 推送到 `main`
 2. Actions 执行 `npm ci` → `npm run validate` → `npm run build` → 上传 Pages artifact
-3. 在仓库 Settings → Pages 确认 Source 为 **GitHub Actions**
+3. 在仓库 Settings → Pages 确认 Source 为 **自动化工作流**
 4. 访问 <https://zideer.github.io/joye-k1s2/>，刷新任意故事页确认无 404
 
 ## 目录结构
