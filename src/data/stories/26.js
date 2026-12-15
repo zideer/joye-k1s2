@@ -1,8 +1,8 @@
 export default {
   id: 26,
   title: '草地上的小发现',
-  date: '2023-06-23',
-  age: '4 岁',
+  date: '2024-06-09',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'season',
   keywords: ['草地', '放大镜', '四叶草', '昆虫', '发现'],

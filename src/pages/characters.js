@@ -52,7 +52,7 @@ export const charactersPage = {
             <div class="characters-hero__meta">
               <span>${icon('user')} 6 位小朋友</span>
               <span>${icon('heart')} 3 位老师</span>
-              <span>${icon('sun')} 2022—2023 学年</span>
+              <span>${icon('sun')} 小班下学期</span>
             </div>
             <a class="button button--primary" href="#/stories/1">从第 1 篇开始认识 ${icon('arrowRight')}</a>
           </div>

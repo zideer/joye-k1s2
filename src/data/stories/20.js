@@ -1,8 +1,8 @@
 export default {
   id: 20,
   title: '春游那天，我带错了东西',
-  date: '2023-05-30',
-  age: '4 岁',
+  date: '2024-05-30',
+  age: '3 岁 10 个月',
   chapter: 3,
   category: 'growth',
   keywords: ['春游', '清单', '分享', '公园', '小黄袋'],

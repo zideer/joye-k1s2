@@ -1,8 +1,8 @@
 export default {
   id: 19,
   title: '我的画里有五个朋友',
-  date: '2023-05-23',
-  age: '4 岁',
+  date: '2024-05-23',
+  age: '3 岁 10 个月',
   chapter: 3,
   category: 'friendship',
   keywords: ['画画', '朋友', '五个', '特征', '空位'],

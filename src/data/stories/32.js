@@ -1,8 +1,8 @@
 export default {
   id: 32,
   title: '方嘉桐的轮子问题',
-  date: '2023-07-07',
-  age: '4 岁',
+  date: '2024-07-07',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'imagination',
   keywords: ['方嘉桐', '轮子', '问题', '圆', '实验'],

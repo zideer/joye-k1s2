@@ -1,8 +1,8 @@
 export default {
   id: 3,
   title: '我还想以前的老师',
-  date: '2023-02-14',
-  age: '3 岁 9 个月',
+  date: '2024-02-14',
+  age: '3 岁 7 个月',
   chapter: 1,
   category: 'emotion',
   keywords: ['林老师', '想念', '米老师', '向日葵', '画画'],

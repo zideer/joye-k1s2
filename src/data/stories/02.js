@@ -1,8 +1,8 @@
 export default {
   id: 2,
   title: '米老师的马尾辫会跳舞',
-  date: '2023-02-09',
-  age: '3 岁 9 个月',
+  date: '2024-02-09',
+  age: '3 岁 6 个月',
   chapter: 1,
   category: 'school',
   keywords: ['马尾辫', '动作游戏', '米老师', '观察'],

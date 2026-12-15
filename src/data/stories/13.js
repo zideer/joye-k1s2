@@ -1,8 +1,8 @@
 export default {
   id: 13,
   title: '我们吵架了，又和好了',
-  date: '2023-04-12',
-  age: '3 岁 11 个月',
+  date: '2024-04-12',
+  age: '3 岁 9 个月',
   chapter: 2,
   category: 'emotion',
   keywords: ['吵架', '和好', '魏佳悦', '道歉', '轮流'],

@@ -1,8 +1,8 @@
 export default {
   id: 30,
   title: '米老师也有小烦恼',
-  date: '2023-06-29',
-  age: '4 岁',
+  date: '2024-06-29',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'school',
   keywords: ['米老师', '烦恼', '关心', '加油卡', '大人'],

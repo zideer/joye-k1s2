@@ -1,8 +1,8 @@
 export default {
   id: 7,
   title: '米老师的笑声',
-  date: '2023-03-08',
-  age: '3 岁 10 个月',
+  date: '2024-03-08',
+  age: '3 岁 7 个月',
   chapter: 1,
   category: 'school',
   keywords: ['笑声', '米老师', '唱歌', '游戏', '期待'],

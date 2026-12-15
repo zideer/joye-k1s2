@@ -16,7 +16,7 @@ const friendById = (id) => friends.find((friend) => friend.id === id);
 const hero = () => `
   <section class="hero">
     <div class="hero__text">
-      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 小一班 · 2022—2023 学年下学期</p>
+      <p class="eyebrow"><span class="eyebrow__line"></span>星光国际幼儿园 · 小一班</p>
       <h1 class="hero__title">你好，米老师！<br /><span class="hero__name">我是于佳宜。</span></h1>
       <p class="hero__subtitle">新学期来了，新老师来了，我和好朋友们也有了好多新故事。这个春天，我们还要一起去搭帐篷、看小鱼、烤红薯！</p>
       <div class="hero__actions">
@@ -46,7 +46,7 @@ const hero = () => `
       <div class="hero__quote">
         ${icon('quote')}
         <p>“她的马尾辫会甩。”</p>
-        <span>—— 于佳宜，3 岁 9 个月</span>
+        <span>—— 于佳宜，3 岁 6 个月</span>
       </div>
     </div>
   </section>
@@ -56,10 +56,10 @@ const semesterIntro = () => `
   <section class="section semester-intro" id="semester">
     <p class="eyebrow"><span class="eyebrow__line"></span>这个学期</p>
     <h2>从一声“早上好”，到一句“明年见”</h2>
-    <p class="semester-intro__lead">2023 年 2 月到 7 月。开学时，教室里站着一位新老师；放假前，我们已经会一起搭帐篷、烤红薯、看星星。中间隔着的，是 35 个普通又不太普通的日子。</p>
+    <p class="semester-intro__lead">2 月到 7 月。开学时，教室里站着一位新老师；放假前，我们已经会一起搭帐篷、烤红薯、看星星。中间隔着的，是 35 个普通又不太普通的日子。</p>
     <div class="semester-intro__meta">
-      <div><span>时间</span><p>2023 年 2 月 — 7 月</p></div>
-      <div><span>年龄</span><p>3 岁 9 个月 → 4 岁</p></div>
+      <div><span>时间</span><p>2 月 — 7 月</p></div>
+      <div><span>年龄</span><p>3 岁 6 个月 → 4 岁</p></div>
       <div><span>新老师</span><p>米老师 · 马尾辫会跳舞</p></div>
       <div><span>大事件</span><p>春天的种子 · 帐篷里的周末</p></div>
     </div>
@@ -110,7 +110,7 @@ const joyeIntro = () => {
       <div class="intro__grid">
         <figure class="intro__portrait">
           <img src="${asset(joye.image)}" alt="${escapeHTML(joye.alt)}" width="900" height="1200" loading="lazy" />
-          <figcaption>于佳宜 · Joye · 3 岁 9 个月 → 4 岁</figcaption>
+          <figcaption>于佳宜 · Joye · 3 岁 6 个月 → 4 岁</figcaption>
         </figure>
         <div class="intro__copy">
           <span class="tag" style="--tag-color:${joye.color};--tag-soft:${joye.soft}">${joye.badge}</span>
@@ -313,20 +313,20 @@ const campingFeature = () => {
 
 const entryTimeline = () => {
   const milestones = [
-    { date: '2023-02-06', title: '新老师来了', text: '林老师调走了，米老师的马尾辫甩进了教室。', href: '#/stories/1' },
-    { date: '2023-03-20', title: '佳悦的春天计划', text: '穿新裙子、种一朵花、和好朋友野餐。', href: '#/stories/9' },
-    { date: '2023-04-19', title: '四叶草基地', text: '毯子一盖，小桌子变成了秘密基地。', href: '#/stories/14' },
-    { date: '2023-05-30', title: '春游，背错了包', text: '点心的黄袋子没带，朋友们把点心分给她。', href: '#/stories/20' },
-    { date: '2023-06-13', title: '爸爸说，去露营', text: '端午节，全班和爸爸妈妈一起去郊外。', href: '#/stories/22' },
-    { date: '2023-06-22', title: '帐篷站起来了', text: '先钉地钉，再撑杆子，草地上的小房子。', href: '#/stories/24' },
-    { date: '2023-07-21', title: '一包向日葵种子', text: '学期最后一天，米老师把种子放进每个手心。', href: '#/stories/35' }
+    { date: '2024-02-06', title: '新老师来了', text: '林老师调走了，米老师的马尾辫甩进了教室。', href: '#/stories/1' },
+    { date: '2024-03-20', title: '佳悦的春天计划', text: '穿新裙子、种一朵花、和好朋友野餐。', href: '#/stories/9' },
+    { date: '2024-04-19', title: '四叶草基地', text: '毯子一盖，小桌子变成了秘密基地。', href: '#/stories/14' },
+    { date: '2024-05-30', title: '春游，背错了包', text: '点心的黄袋子没带，朋友们把点心分给她。', href: '#/stories/20' },
+    { date: '2024-06-06', title: '爸爸说，去露营', text: '端午节，全班和爸爸妈妈一起去郊外。', href: '#/stories/22' },
+    { date: '2024-06-08', title: '帐篷站起来了', text: '先钉地钉，再撑杆子，草地上的小房子。', href: '#/stories/24' },
+    { date: '2024-07-21', title: '一包向日葵种子', text: '学期最后一天，米老师把种子放进每个手心。', href: '#/stories/35' }
   ];
   return `
     <section class="section timeline-section">
       <div class="section-heading">
         <p class="eyebrow"><span class="eyebrow__line"></span>这个学期的时间线</p>
         <h2>从“米老师是谁”，到“米老师，明年见”</h2>
-        <p>一个三岁九个月的小孩，走过一个春天和一个夏天。</p>
+        <p>一个三岁半的小孩，走过一个春天和一个夏天。</p>
       </div>
       <ol class="timeline">
         ${milestones

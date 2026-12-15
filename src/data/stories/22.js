@@ -1,8 +1,8 @@
 export default {
   id: 22,
   title: '爸爸说，周末去露营',
-  date: '2023-06-13',
-  age: '4 岁',
+  date: '2024-06-06',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'family',
   keywords: ['露营', '爸爸', '帐篷', '期待', '担心'],

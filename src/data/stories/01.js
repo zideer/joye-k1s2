@@ -1,8 +1,8 @@
 export default {
   id: 1,
   title: '新学期，我有一位米老师',
-  date: '2023-02-06',
-  age: '3 岁 9 个月',
+  date: '2024-02-06',
+  age: '3 岁 6 个月',
   chapter: 1,
   category: 'school',
   keywords: ['米老师', '新学期', '小豆子发芽', '马尾辫', '林老师'],

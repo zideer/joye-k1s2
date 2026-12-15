@@ -1,8 +1,8 @@
 export default {
   id: 25,
   title: '李文允爸爸的钓鱼竿',
-  date: '2023-06-23',
-  age: '4 岁',
+  date: '2024-06-09',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['钓鱼', '李文允', '耐心', '小溪', '放生'],

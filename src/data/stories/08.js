@@ -1,8 +1,8 @@
 export default {
   id: 8,
   title: '李文允带来了一个好消息',
-  date: '2023-03-14',
-  age: '3 岁 10 个月',
+  date: '2024-03-14',
+  age: '3 岁 8 个月',
   chapter: 2,
   category: 'family',
   keywords: ['李文允', '好消息', '钢琴', '李老师', '音乐会'],

@@ -1,8 +1,8 @@
 export default {
   id: 12,
   title: '张申浦的英雄任务',
-  date: '2023-04-04',
-  age: '3 岁 11 个月',
+  date: '2024-04-04',
+  age: '3 岁 8 个月',
   chapter: 2,
   category: 'imagination',
   keywords: ['张申浦', '英雄', '任务', '帮忙', '小班'],

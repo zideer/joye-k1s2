@@ -1,8 +1,8 @@
 export default {
   id: 9,
   title: '魏佳悦的春天计划',
-  date: '2023-03-20',
-  age: '3 岁 11 个月',
+  date: '2024-03-20',
+  age: '3 岁 8 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['魏佳悦', '春天计划', '种花', '野餐', '计划'],

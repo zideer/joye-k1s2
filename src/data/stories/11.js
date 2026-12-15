@@ -1,8 +1,8 @@
 export default {
   id: 11,
   title: '杨依鹿的公主裙',
-  date: '2023-03-29',
-  age: '3 岁 11 个月',
+  date: '2024-03-29',
+  age: '3 岁 8 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['杨依鹿', '公主裙', '奶奶', '保护', '玩耍'],

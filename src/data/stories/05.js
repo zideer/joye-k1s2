@@ -1,8 +1,8 @@
 export default {
   id: 5,
   title: '今天我来当小帮手',
-  date: '2023-02-23',
-  age: '3 岁 9 个月',
+  date: '2024-02-23',
+  age: '3 岁 7 个月',
   chapter: 1,
   category: 'growth',
   keywords: ['小帮手', '合作', '蜡笔', '米老师', '分工'],

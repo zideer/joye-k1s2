@@ -1,8 +1,8 @@
 export default {
   id: 14,
   title: '三个人的秘密基地',
-  date: '2023-04-19',
-  age: '3 岁 11 个月',
+  date: '2024-04-19',
+  age: '3 岁 9 个月',
   chapter: 2,
   category: 'friendship',
   keywords: ['秘密基地', '张申浦', '加入', '四叶草', '朋友'],

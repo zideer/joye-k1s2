@@ -1,8 +1,8 @@
 export default {
   id: 16,
   title: '今天我们上音乐课',
-  date: '2023-05-05',
-  age: '4 岁',
+  date: '2024-05-05',
+  age: '3 岁 9 个月',
   chapter: 3,
   category: 'school',
   keywords: ['音乐课', '指挥', '李文允', '手风琴', '合作'],

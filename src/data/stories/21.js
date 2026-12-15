@@ -1,8 +1,8 @@
 export default {
   id: 21,
   title: '谁把我的积木城堡碰倒了',
-  date: '2023-06-05',
-  age: '4 岁',
+  date: '2024-06-05',
+  age: '3 岁 10 个月',
   chapter: 3,
   category: 'emotion',
   keywords: ['积木', '生气', '道歉', '重建', '规则'],

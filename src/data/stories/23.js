@@ -1,8 +1,8 @@
 export default {
   id: 23,
   title: '我的露营小背包',
-  date: '2023-06-21',
-  age: '4 岁',
+  date: '2024-06-07',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'growth',
   keywords: ['露营', '背包', '清单', '需要', '想要'],

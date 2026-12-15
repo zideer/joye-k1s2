@@ -1,8 +1,8 @@
 export default {
   id: 27,
   title: '烤红薯和暖暖的篝火',
-  date: '2023-06-23',
-  age: '4 岁',
+  date: '2024-06-09',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'family',
   keywords: ['篝火', '烤红薯', '星星', '安全', '唱歌'],

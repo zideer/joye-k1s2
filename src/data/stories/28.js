@@ -1,8 +1,8 @@
 export default {
   id: 28,
   title: '方嘉桐非要去灭火',
-  date: '2023-06-23',
-  age: '4 岁',
+  date: '2024-06-09',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'emotion',
   keywords: ['篝火', '害怕', '安全', '方嘉桐', '大人'],

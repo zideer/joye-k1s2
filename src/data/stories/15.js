@@ -1,8 +1,8 @@
 export default {
   id: 15,
   title: '春天跑进了幼儿园',
-  date: '2023-04-26',
-  age: '4 岁',
+  date: '2024-04-26',
+  age: '3 岁 9 个月',
   chapter: 3,
   category: 'season',
   keywords: ['春天', '小豆子', '移栽', '寻找', '长大'],

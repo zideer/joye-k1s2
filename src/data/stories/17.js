@@ -1,8 +1,8 @@
 export default {
   id: 17,
   title: '一颗种子的小旅行',
-  date: '2023-05-11',
-  age: '4 岁',
+  date: '2024-05-11',
+  age: '3 岁 10 个月',
   chapter: 3,
   category: 'growth',
   keywords: ['种子', '蒲公英', '旅行', '风', '长大'],

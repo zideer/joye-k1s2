@@ -1,8 +1,8 @@
 export default {
   id: 24,
   title: '我们一起搭帐篷',
-  date: '2023-06-22',
-  age: '4 岁',
+  date: '2024-06-08',
+  age: '3 岁 10 个月',
   chapter: 4,
   category: 'friendship',
   keywords: ['露营', '帐篷', '合作', '爸爸们', '小锤子'],
@@ -16,7 +16,7 @@ export default {
     prompt: `Warm original children's picture-book illustration, soft gouache and colored-pencil texture, a green campsite in June at golden hour. A yellow dome tent being pitched: Joye (shoulder-length wavy black hair, yellow star hairpin, short-sleeve yellow dress) and her dad (short black hair, glasses, casual shirt) each hold a corner of the fabric; Liwenyun squats counting tent pegs; Fangjiatong carries a bundle of tent poles; Weijiayue waves by a pink tent. Miss Mi (high ponytail, outdoor vest) helps thread poles in the distance. Golden evening light, grassy meadow, distant hills. No text, no letters, no words anywhere. 4:3 composition, happy teamwork mood, high quality.`
   },
   body: [
-    '端午节第一天，我们到了露营地。',
+    '端午假期的第一天，我们到了露营地。',
     '那是一大片草地，草到我的小腿那么高。远处有山，近处有一条小溪。草地上已经有人在搭帐篷了。',
     '“我们的帐篷是黄色的。”爸爸说。',
     '他从车里拖出一个大包，往地上一倒。',

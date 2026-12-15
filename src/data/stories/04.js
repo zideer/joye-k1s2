@@ -1,8 +1,8 @@
 export default {
   id: 4,
   title: '米老师记住了我的小秘密',
-  date: '2023-02-17',
-  age: '3 岁 9 个月',
+  date: '2024-02-17',
+  age: '3 岁 7 个月',
   chapter: 1,
   category: 'growth',
   keywords: ['米老师', '名字贴', '小秘密', '小豆子', '信任'],

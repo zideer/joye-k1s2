@@ -1,8 +1,8 @@
 export default {
   id: 31,
   title: '李文允教我听音乐',
-  date: '2023-07-04',
-  age: '4 岁',
+  date: '2024-07-04',
+  age: '3 岁 11 个月',
   chapter: 5,
   category: 'friendship',
   keywords: ['李文允', '音乐', '听', '想象', '朋友'],

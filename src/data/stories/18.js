@@ -1,8 +1,8 @@
 export default {
   id: 18,
   title: '下雨天的教室探险',
-  date: '2023-05-17',
-  age: '4 岁',
+  date: '2024-05-17',
+  age: '3 岁 10 个月',
   chapter: 3,
   category: 'imagination',
   keywords: ['下雨天', '探险', '教室', '勇气', '米老师'],

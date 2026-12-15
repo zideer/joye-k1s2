@@ -1,8 +1,8 @@
 export default {
   id: 6,
   title: '我的新座位',
-  date: '2023-03-02',
-  age: '3 岁 10 个月',
+  date: '2024-03-02',
+  age: '3 岁 7 个月',
   chapter: 1,
   category: 'emotion',
   keywords: ['新座位', '杨依鹿', '适应', '画画', '米老师'],
